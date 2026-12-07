@@ -1,0 +1,16 @@
+3500 decided games
+
+Wins of row against column (wins/games, win %):
+                                 b10c128          tiny-40d-noswa                   b6c96                tiny-40d                tiny-12d
+b10c128                                -           303/500 60.6%                       -           266/500 53.2%                       -
+tiny-40d-noswa             197/500 39.4%                       -           457/500 91.4%           242/500 48.4%           350/500 70.0%
+b6c96                                  -             43/500 8.6%                       -             32/500 6.4%                       -
+tiny-40d                   234/500 46.8%           258/500 51.6%           468/500 93.6%                       -           352/500 70.4%
+tiny-12d                               -           150/500 30.0%                       -           148/500 29.6%                       -
+
+Elo (one standard error, relative to the field):
+  b10c128             141.6 +/- 10.1
+  tiny-40d            104.8 +/- 7.6
+  tiny-40d-noswa       82.4 +/- 7.5
+  tiny-12d            -55.3 +/- 10.7
+  b6c96              -341.3 +/- 16.9

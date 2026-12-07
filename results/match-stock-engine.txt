@@ -1,0 +1,12 @@
+1000 decided games
+
+Wins of row against column (wins/games, win %):
+                            searchless-baduk                   b10c128                     b6c96
+searchless-baduk                           -             224/500 44.8%             450/500 90.0%
+b10c128                        276/500 55.2%                         -                         -
+b6c96                           50/500 10.0%                         -                         -
+
+Elo (one standard error, relative to the field):
+  b10c128               137.8 +/- 13.5
+  searchless-baduk      102.1 +/- 10.0
+  b6c96                -277.1 +/- 17.9
