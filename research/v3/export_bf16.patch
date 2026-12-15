@@ -1,0 +1,18 @@
+--- a/python/export_model_bf16.py
++++ b/python/export_model_bf16.py
+@@ -1,4 +1,5 @@
+ #!/usr/bin/python3
++BF16_ROUND = True
+ import sys
+ import os
+ import argparse
+@@ -376,6 +377,9 @@
+     def write_weights(weights):
+         # Little endian
+         reshaped = np.reshape(weights.detach().numpy(),[-1])
++        if BF16_ROUND:  # v3: round to bf16 precision (nearest even) so gzip can shrink the file
++            u = reshaped.astype(np.float32).view(np.uint32)
++            reshaped = ((u + np.uint32(0x7FFF) + ((u >> np.uint32(16)) & np.uint32(1))) & np.uint32(0xFFFF0000)).view(np.float32)
+         num_weights = len(reshaped)
+         writestr("@BIN@")
+         f.write(struct.pack(f'<{num_weights}f',*reshaped))

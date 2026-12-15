@@ -1,0 +1,2 @@
+TOP1 L2-loopscratch.ckpt	19x19 top-1 38.47% ±0.13 (140728 rows)	all sizes 39.08% (200000 rows)
+TOP1 c0-p1colab.ckpt	19x19 top-1 39.59% ±0.13 (140728 rows)	all sizes 40.21% (200000 rows)

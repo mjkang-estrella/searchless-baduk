@@ -139,7 +139,22 @@ play/      GTP config for searchless play
 eval/      engine download, opponent download, match runner, summarizer
 train/     the training pipeline
 results/   match tables and validation curves behind the numbers above
+docs/      research log and improvement notes (Korean)
+research/  code and result tables of the later experiments
 ```
+
+## Research notes
+
+After this release, two follow-up rounds tried to make a stronger net under the same limits (at most 1M parameters,
+a 4 MB file, stock KataGo v1.18.1) and then to beat KataGo nets that search while ours plays at one evaluation per
+move. Neither produced a net that beats this release, and the weights above are unchanged. What was tried, what
+was measured and why it failed are recorded in Korean:
+
+- [`docs/RESEARCH_LOG_v1-v3.ko.md`](docs/RESEARCH_LOG_v1-v3.ko.md): settings, results, costs and limits of every
+  experiment (policy sharpening, architecture and data probes, continued training, looped transformers).
+- [`docs/IMPROVEMENTS.ko.md`](docs/IMPROVEMENTS.ko.md): every idea with its status and reason, next priorities,
+  and how to reproduce the experiments with [`research/v3/`](research/v3/).
+- [`FRONTIER_PLAN.ko.md`](FRONTIER_PLAN.ko.md): the next research plan (strength per megabyte for strong nets).
 
 ## Credits and license
 

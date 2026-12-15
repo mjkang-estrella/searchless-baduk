@@ -1,0 +1,3 @@
+TOP1 c1-cont19.ckpt	19x19 top-1 41.34% ±0.13 (140728 rows)	all sizes 41.81% (200000 rows)
+TOP1 v1.ckpt	19x19 top-1 41.22% ±0.13 (140728 rows)	all sizes 41.81% (200000 rows)
+TOP1 c0-p1colab.ckpt	19x19 top-1 39.59% ±0.13 (140728 rows)	all sizes 40.21% (200000 rows)

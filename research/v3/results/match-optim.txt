@@ -1,0 +1,14 @@
+1800 decided games
+
+Wins of row against column (wins/games, win %):
+                           k30             k30opt          b6c96-v16             k30pol
+k30                          -      178/300 59.3%      199/300 66.3%      160/300 53.3%
+k30opt           122/300 40.7%                  -      163/300 54.3%      124/300 41.3%
+b6c96-v16        101/300 33.7%      137/300 45.7%                  -      125/300 41.7%
+k30pol           140/300 46.7%      176/300 58.7%      175/300 58.3%                  -
+
+Elo (one standard error, relative to the field):
+  k30             51.3 +/- 8.9
+  k30pol          24.1 +/- 8.8
+  k30opt         -24.1 +/- 8.8
+  b6c96-v16      -51.3 +/- 8.9

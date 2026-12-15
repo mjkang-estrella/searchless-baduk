@@ -1,0 +1,3 @@
+TOP1 L1-loop2x6.ckpt	19x19 top-1 41.23% ±0.13 (140728 rows)	all sizes 41.75% (200000 rows)
+TOP1 v1.ckpt	19x19 top-1 41.22% ±0.13 (140728 rows)	all sizes 41.81% (200000 rows)
+TOP1 c1-cont19.ckpt	19x19 top-1 41.34% ±0.13 (140728 rows)	all sizes 41.81% (200000 rows)

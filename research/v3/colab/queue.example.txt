@@ -1,0 +1,10 @@
+# NAME|MODEL|DATASET|SAMPLES|OPTS_JSON|NEW   (NEW = samples this run trains x per-sample cost factor, for the CCU check)
+# The v3 probes as they ran (2026-12-09 .. 12-14). SAMPLES is absolute when "init" carries a sample counter (v1: 141,652,224).
+# Lines starting with # are skipped; a line "STOP" ends the queue. Copy to queue.txt and keep the lines you want.
+#s1-soft05|v2b8c96h3|fresh30|30000000|{"extra": "-soft-policy-weight-scale 0.5"}|
+#c1-cont19|v2b8c96h3|old30+fresh30|171652224|{"only19": true, "init": "init/v1.ckpt", "lr": "(0,2.8),(162652K,0.96)"}|30000000
+#d1-only19|v2b8c96h3|fresh30|30000000|{"only19": true}|
+#c2-anneal|v2b8c96h3|old30|183652224|{"init": "runs/c1-cont19/c1-cont19.ckpt", "lr": "(0,0.32),(179652K,0.1)", "refs": ["init/v1.ckpt", "runs/c1-cont19/c1-cont19.ckpt"]}|12000000
+#L1-loop2x6|v3loop2x6|old30+fresh30|153652224|{"only19": true, "init": "init/v1-loop2x6.ckpt", "lr": "(0,2.8),(162652K,0.96)", "noexport": true, "refs": ["init/v1.ckpt", "runs/c1-cont19/c1-cont19.ckpt"]}|21000000
+#L2-loopscratch|v3loop2x6s|fresh30|15000000|{"lr": "(0,8.0),(21000K,2.8),(26400K,0.96)", "noexport": true, "refs": ["runs/c0-p1colab/c0-p1colab.ckpt"]}|26000000
+#L3-loopopen|v3loop2x6|old30+fresh30|156652224|{"only19": true, "init": "init/v1-loop2x6-g05.ckpt", "lr": "(0,2.8),(162652K,0.96)", "noexport": true, "refs": ["init/v1.ckpt", "runs/c1-cont19/c1-cont19.ckpt"]}|26000000

@@ -1,0 +1,14 @@
+900 decided games
+
+Wins of row against column (wins/games, win %):
+                              v1           b6c96-v64          b10c128-v4          b10c128-v2
+v1                             -        76/300 25.3%        81/300 27.0%       103/300 34.3%
+b6c96-v64          224/300 74.7%                   -                   -                   -
+b10c128-v4         219/300 73.0%                   -                   -                   -
+b10c128-v2         197/300 65.7%                   -                   -                   -
+
+Elo (one standard error, relative to the field):
+  b6c96-v64        68.3 +/- 18.9
+  b10c128-v4       53.5 +/- 18.6
+  b10c128-v2       -6.1 +/- 17.7
+  v1             -118.8 +/- 9.6
